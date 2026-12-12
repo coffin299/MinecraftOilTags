@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:cooking_oil", "required": false },
+    { "id": "hearthandharvest:cooking_oil", "required": false },
+    { "id": "cookscollection:cooking_oil", "required": false },
+    { "id": "#c:cooking_oil", "required": false },
+    { "id": "#c:cookingoil", "required": false }
+  ]
+}

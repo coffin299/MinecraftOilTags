@@ -120,6 +120,10 @@ Farmers Structures、Potted Delight、Chef's Delight、Autochef's Delight など
 - Farm & Charm: crafting_bowl dough（粉・酵母）
 - ExtraDelight: honey_ham（バター）、frosting_* 16色（バター）
 - ExtraDelight × Hearth and Harvest 調理油統合: mixing_bowl 13件 + Create mixing 7件で `extradelight:oil_fluid` を `#c:cooking_oil` に変更（HH の `hearthandharvest:cooking_oil` 流体も同一タグ）
+- Create 揚げ物（chips / fries 等 6件）: `extradelight:frying_oil` → `#c:cooking_oil`（Cooks Collection / HH / ED の油瓶が使える）
+- `extradelight:frying_oil` タグ自体にも `#c:cooking_oil` を追加
+
+**Create / JEI について:** レシピの**出力**は常に1つの具体 ID で表示されます（タグ出力は不可）。入力側がタグ化されていれば、JEI で油スロットを切替えたときに HH / ED 流体などが順番に見えます。Cooks Collection の `cooking_oil` は**アイテムのみ**（流体なし）のため、Basin の流体スロットには出ず、揚げ物など**アイテムタグ**参照レシピで使えます。
 
 Create 本体の dough クラフトは既に `#c:flours/wheat` を使用しているため上書き不要。
 
