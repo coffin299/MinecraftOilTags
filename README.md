@@ -125,10 +125,12 @@ Farmers Structures、Potted Delight、Chef's Delight、Autochef's Delight など
 
 **Create / JEI について:** レシピの**出力**は常に1つの具体 ID で表示されます（タグ出力は不可）。入力側がタグ化されていれば、JEI で油スロットを切替えたときに HH / ED 流体などが順番に見えます。Cooks Collection の `cooking_oil` は**アイテムのみ**（流体なし）のため、Basin の流体スロットには出ず、揚げ物など**アイテムタグ**参照レシピで使えます。
 
-**ExtraDelight `oil_fluid` を使いたい場合（推奨経路）:**
-1. HH / Cooks Collection の油瓶 → クラフトで `extradelight:cooking_oil` に変換
-2. 油瓶×4 + バケツ → `extradelight:oil_fluid_bucket`（`#c:cooking_oil` 対応）
-3. Create Mixer: HH の `cooking_oil` 流体 250mB → `extradelight:oil_fluid` 250mB
+**油の相互変換:**
+1. 瓶（作業台）: HH ↔ ED、Cooks Collection → ED
+2. バケツ: `#c:cooking_oil` ×4 + バケツ → `extradelight:oil_fluid_bucket`
+3. Create Mixer（双方向・250mB）:
+   - HH `cooking_oil` → ED `oil_fluid`
+   - ED `oil_fluid` → HH `cooking_oil`
 
 Create 本体の dough クラフトは既に `#c:flours/wheat` を使用しているため上書き不要。
 

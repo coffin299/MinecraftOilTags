@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "extradelight" },
+    { "type": "neoforge:mod_loaded", "modid": "hearthandharvest" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "other" }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "extradelight:cooking_oil" }
+  ],
+  "result": {
+    "count": 1,
+    "id": "hearthandharvest:cooking_oil"
+  }
+}

@@ -9,7 +9,7 @@ import com.coffin299.universalingredientbridge.config.ModConfigs;
  */
 public final class StartupDiagnostics {
     // データパック側で同梱しているレシピ互換ファイル数（手動メンテ）
-    public static final int BUNDLED_RECIPE_COMPAT_COUNT = 56;
+    public static final int BUNDLED_RECIPE_COMPAT_COUNT = 58;
     // データパック側で同梱している主要な Item タグファイル数（手動メンテ）
     public static final int BUNDLED_ITEM_TAG_FILE_COUNT = 33;
     // データパック側で同梱している主要な Fluid タグファイル数（手動メンテ）
