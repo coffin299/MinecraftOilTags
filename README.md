@@ -108,7 +108,7 @@ Farmers Structures、Potted Delight、Chef's Delight、Autochef's Delight など
 
 | 件数 | 内容 |
 |------|------|
-| 26 | 同梱レシピ互換ファイル数 |
+| 46 | 同梱レシピ互換ファイル数 |
 
 内訳の例:
 
@@ -119,6 +119,7 @@ Farmers Structures、Potted Delight、Chef's Delight、Autochef's Delight など
 - Croptopia: nether_star_cake（生地）
 - Farm & Charm: crafting_bowl dough（粉・酵母）
 - ExtraDelight: honey_ham（バター）、frosting_* 16色（バター）
+- ExtraDelight × Hearth and Harvest 調理油統合: mixing_bowl 13件 + Create mixing 7件で `extradelight:oil_fluid` を `#c:cooking_oil` に変更（HH の `hearthandharvest:cooking_oil` 流体も同一タグ）
 
 Create 本体の dough クラフトは既に `#c:flours/wheat` を使用しているため上書き不要。
 
@@ -182,6 +183,8 @@ gradlew.bat runServer
 手動実行時は指定タグが作成され、そのタグに Release が作られます。
 
 Actions のタグ入力欄は、この workflow がデフォルトブランチに載ったあとに表示されます。
+
+CI の `./gradlew build` は Maven Central の一時的な 429 に備え、最大 3 回まで再試行します。
 
 ## プロジェクト構成
 

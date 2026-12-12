@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "extradelight" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "extradelight" }
+  ],
+  "type": "extradelight:mixing_bowl",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "fluids": [
+    {
+      "amount": 250,
+      "tag": "c:cooking_oil"
+    },
+    {
+      "amount": 250,
+      "tag": "extradelight:lemon_or_lime_juice"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "extradelight:processed/tomato"
+    },
+    {
+      "tag": "extradelight:processed/cucumber"
+    },
+    {
+      "tag": "extradelight:processed/onion"
+    },
+    {
+      "tag": "c:mint"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:shirazi_salad"
+  },
+  "stirs": 2,
+  "utensil": {
+    "tag": "c:spoons"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "extradelight" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "extradelight" }
+  ],
+  "type": "extradelight:mixing_bowl",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "fluids": [
+    {
+      "amount": 250,
+      "tag": "c:cooking_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "extradelight:processed/grapefruit"
+    },
+    {
+      "tag": "extradelight:processed/beetroot"
+    },
+    {
+      "tag": "c:salt"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "extradelight:grapefruit_beetroot_salad"
+  },
+  "stirs": 2,
+  "utensil": {
+    "tag": "c:spoons"
+  }
+}

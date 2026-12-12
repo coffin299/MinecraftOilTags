@@ -2,12 +2,12 @@
   "replace": false,
   "values": [
     { "id": "extradelight:cooking_oil", "required": false },
+    { "id": "hearthandharvest:cooking_oil", "required": false },
+    { "id": "cookscollection:cooking_oil", "required": false },
     { "id": "croptopia:olive_oil", "required": false },
     { "id": "kaleidoscope_cookery:oil", "required": false },
     { "id": "bakeries:olive_oil", "required": false },
     { "id": "bakeries:pineapple_oil", "required": false },
-    { "id": "cookscollection:cooking_oil", "required": false },
-    { "id": "hearthandharvest:cooking_oil", "required": false },
     { "id": "caupona:walnut_oil", "required": false },
     { "id": "caupona:oil_bottle", "required": false }
   ]

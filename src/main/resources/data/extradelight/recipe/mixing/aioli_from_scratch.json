@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "extradelight" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "extradelight" }
+  ],
+  "type": "extradelight:mixing_bowl",
+  "container": {
+    "count": 1,
+    "id": "minecraft:glass_bottle"
+  },
+  "fluids": [
+    {
+      "amount": 250,
+      "fluid": "extradelight:vinegar_fluid"
+    },
+    {
+      "amount": 250,
+      "tag": "c:cooking_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "extradelight:egg_or_yolk"
+    },
+    {
+      "tag": "extradelight:egg_or_yolk"
+    },
+    {
+      "tag": "extradelight:processed/garlic"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:aioli_jar_item"
+  },
+  "stirs": 8,
+  "utensil": {
+    "item": "extradelight:whisk"
+  }
+}

@@ -24,7 +24,7 @@ gradlew.bat build
 | T4 | FD + Create | **成功** — 両 MOD 検出 / `Done` |
 | T5 | BAC / Croptopia / 複数料理 MOD | **未検証**（時間都合。JAR はローカルに存在） |
 | T6 | タグ解決（`/reload`・ゲーム内確認） | **未検証** |
-| T7 | レシピ互換（EMI/クラフト） | **未検証** |
+| T7 | レシピ互換（EMI/クラフト） | **未検証**（ED/HH 調理油のタグ化上書きは追加済み・実機未確認） |
 | T8 | ユーザー JSON・Config 無効・不正 JSON | **未検証**（テンプレート生成は T1 で確認） |
 | T9 | `gradlew build` | **成功** |
 

@@ -1,6 +1,12 @@
 pluginManagement {
     repositories {
+        // プラグイン本体と推移依存（gson 等）を直接解決できるようにする
+        mavenCentral()
         gradlePluginPortal()
+        maven {
+            name = 'NeoForged'
+            url = 'https://maven.neoforged.net/releases'
+        }
     }
 }
 
