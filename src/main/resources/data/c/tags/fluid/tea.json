@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create:tea", "required": false },
+    { "id": "extradelight:tea_fluid", "required": false }
+  ]
+}

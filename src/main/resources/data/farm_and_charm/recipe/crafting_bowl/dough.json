@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "farm_and_charm" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "letsdo" }
+  ],
+  "type": "farm_and_charm:crafting_bowl",
+  "ingredients": [
+    { "tag": "c:flour" },
+    { "tag": "c:foods/yeast" },
+    { "tag": "farm_and_charm:water_bottles" }
+  ],
+  "result": {
+    "id": "farm_and_charm:dough",
+    "count": 5
+  }
+}

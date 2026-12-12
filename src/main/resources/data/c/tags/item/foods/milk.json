@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "farmersdelight:milk_bottle", "required": false },
+    { "id": "croptopia:milk_bottle", "required": false },
+    { "id": "croptopia:soy_milk", "required": false },
+    { "id": "yeastnfeast:milk_bottle", "required": false },
+    { "id": "bakeries:bottle_milk", "required": false },
+    { "id": "extradelight:soy_milk", "required": false },
+    { "id": "hearthandharvest:goat_milk_bottle", "required": false }
+  ]
+}

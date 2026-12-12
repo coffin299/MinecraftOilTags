@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:yeast", "required": false },
+    { "id": "farm_and_charm:yeast", "required": false },
+    { "id": "yeastnfeast:yeast", "required": false },
+    { "id": "bakeries:bottle_yeast", "required": false }
+  ]
+}

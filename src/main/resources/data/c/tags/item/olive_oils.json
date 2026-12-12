@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "croptopia:olive_oil", "required": false },
+    { "id": "bakeries:olive_oil", "required": false }
+  ]
+}

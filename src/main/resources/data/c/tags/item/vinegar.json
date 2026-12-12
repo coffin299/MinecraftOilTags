@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:vinegar", "required": false },
+    { "id": "culturaldelights:vinegar", "required": false }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:vinegar_fluid", "required": false }
+  ]
+}

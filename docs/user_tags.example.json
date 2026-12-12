@@ -1,0 +1,18 @@
+{
+  "item_tags": {
+    "c:cooking_oil": [
+      "examplemod:cooking_oil"
+    ],
+    "c:flours": [
+      "examplemod:wheat_flour"
+    ],
+    "c:butter": [
+      "examplemod:butter"
+    ]
+  },
+  "fluid_tags": {
+    "c:cooking_oil": [
+      "examplemod:cooking_oil"
+    ]
+  }
+}

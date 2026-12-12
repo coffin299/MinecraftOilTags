@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:oil_fluid", "required": false },
+    { "id": "hearthandharvest:cooking_oil", "required": false }
+  ]
+}

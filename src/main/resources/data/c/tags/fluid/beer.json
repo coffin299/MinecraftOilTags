@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "brewinandchewin:beer", "required": false }
+  ]
+}

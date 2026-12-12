@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "extradelight" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "extradelight" }
+  ],
+  "type": "extradelight:mixing_bowl",
+  "fluids": [
+    {
+      "amount": 250,
+      "fluid": "extradelight:whipped_cream_fluid"
+    }
+  ],
+  "ingredients": [
+    { "tag": "c:butter" },
+    { "tag": "extradelight:sweetener" },
+    { "tag": "c:dyes/black" }
+  ],
+  "result": {
+    "count": 4,
+    "id": "extradelight:frosting_black"
+  },
+  "stirs": 2,
+  "utensil": {
+    "tag": "c:spoons"
+  }
+}

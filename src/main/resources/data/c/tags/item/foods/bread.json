@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "minecraft:bread", "required": false },
+    { "id": "bakeries:country_bread_slice", "required": false },
+    { "id": "bakery:chocolate_bread", "required": false },
+    { "id": "bakery:bread_with_jam", "required": false }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:cheese", "required": false },
+    { "id": "croptopia:cheese", "required": false },
+    { "id": "bakeries:cheese_cube", "required": false },
+    { "id": "bakeries:fresh_cheese_cube", "required": false },
+    { "id": "brewinandchewin:flaxen_cheese_wedge", "required": false },
+    { "id": "brewinandchewin:scarlet_cheese_wedge", "required": false },
+    { "id": "yeastnfeast:cheese_slice", "required": false },
+    { "id": "culturaldelights:cheese_wedge", "required": false },
+    { "id": "hearthandharvest:cheddar_cheese_slice", "required": false },
+    { "id": "hearthandharvest:goat_cheese_slice", "required": false }
+  ]
+}

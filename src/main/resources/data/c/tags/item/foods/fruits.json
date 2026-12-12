@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#c:foods/fruit", "required": false }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:butter", "required": false },
+    { "id": "croptopia:butter", "required": false },
+    { "id": "culturaldelights:butter", "required": false },
+    { "id": "farm_and_charm:butter", "required": false },
+    { "id": "bakeries:butter_cube", "required": false },
+    { "id": "bakeries:bottle_butter", "required": false },
+    { "id": "hearthandharvest:butter", "required": false }
+  ]
+}

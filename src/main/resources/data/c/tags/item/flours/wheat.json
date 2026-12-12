@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create:wheat_flour", "required": false },
+    { "id": "croptopia:flour", "required": false },
+    { "id": "extradelight:flour", "required": false },
+    { "id": "farm_and_charm:flour", "required": false },
+    { "id": "bakeries:flour", "required": false },
+    { "id": "bakeries:whole_wheat_flour", "required": false },
+    { "id": "kaleidoscope_cookery:flour", "required": false },
+    { "id": "hearthandharvest:flour", "required": false }
+  ]
+}

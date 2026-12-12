@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "bakeries" },
+    { "type": "neoforge:mod_loaded", "modid": "create" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "bakeries" }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    { "tag": "c:flours" },
+    { "tag": "c:flours" },
+    { "tag": "c:flours" },
+    { "tag": "c:flours" },
+    {
+      "type": "fluid_stack",
+      "amount": 250,
+      "fluid": "minecraft:water"
+    },
+    { "item": "bakeries:bottle_yeast" },
+    { "tag": "c:salt" }
+  ],
+  "results": [
+    { "id": "bakeries:salted_dough" },
+    { "id": "minecraft:glass_bottle" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "bakeries" },
+    { "type": "neoforge:mod_loaded", "modid": "create" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "bakeries" }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    { "tag": "c:flours" },
+    { "tag": "c:flours" },
+    { "tag": "c:flours" },
+    { "item": "minecraft:sugar" },
+    { "tag": "c:butter" },
+    { "tag": "c:butter" },
+    { "tag": "c:salt" }
+  ],
+  "results": [
+    { "id": "bakeries:butter_flour_sand" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "extradelight:broth_fluid", "required": false },
+    { "id": "caupona:stock", "required": false }
+  ]
+}

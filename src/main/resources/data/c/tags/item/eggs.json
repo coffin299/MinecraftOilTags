@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "minecraft:egg", "required": false },
+    { "id": "bakeries:raw_egg", "required": false },
+    { "id": "bakeries:whole_egg", "required": false },
+    { "id": "kaleidoscope_cookery:egg", "required": false }
+  ]
+}

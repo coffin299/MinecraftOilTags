@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+out/
+bin/
+repo/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# NeoForge run
+run/
+runs/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs / local audit scratch
+*.log
+audit_output/recipes/

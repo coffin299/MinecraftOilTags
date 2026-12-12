@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "croptopia" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "croptopia" }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": { "item": "minecraft:nether_star" },
+    "2": { "tag": "c:doughs" },
+    "4": { "item": "minecraft:sugar" }
+  },
+  "pattern": [
+    " 1 ",
+    "222",
+    "444"
+  ],
+  "result": {
+    "count": 1,
+    "id": "croptopia:nether_star_cake"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "croptopia:salt", "required": false },
+    { "id": "ratatouille:salt", "required": false },
+    { "id": "extradelight:salt", "required": false },
+    { "id": "bakeries:salt", "required": false },
+    { "id": "cookscollection:salt", "required": false },
+    { "id": "hearthandharvest:salt", "required": false }
+  ]
+}
