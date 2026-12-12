@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "extradelight" },
+    { "type": "neoforge:mod_loaded", "modid": "cookscollection" },
+    { "type": "universalingredientbridge:config_enabled", "feature": "recipe_compat", "module": "other" }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "cookscollection:cooking_oil" }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:cooking_oil"
+  }
+}
